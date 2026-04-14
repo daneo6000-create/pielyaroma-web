@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piel y Aroma Store | Skincare & Belleza Chile ✨</title>
+    <meta name="description" content="Tu tienda de confianza en Santiago para packs de skincare, capilar y autocuidado.">
+    
+    <!-- Scripts y Estilos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --brand-pink: #e87a90;
+            --brand-light-pink: #fdf2f5;
+            --brand-beige: #f9f6f2;
+        }
+        body { font-family: 'Poppins', sans-serif; color: #333; background-color: var(--brand-beige); }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        
+        /* Contenedor de imagen uniforme */
+        .product-image-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 110%; /* Proporción ligeramente vertical para mostrar bien los envases */
+            overflow: hidden;
+            border-radius: 1rem 1rem 0 0;
+            background-color: #f3f3f3;
+        }
+        .product-image-container img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Asegura que la imagen llene el espacio sin deformarse */
+            transition: transform 0.5s ease;
+        }
+        .product-card:hover img { transform: scale(1.05); }
+        
+        .btn-hover { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .btn-hover:hover { transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgba(232, 122, 144, 0.3); }
+    </style>
+</head>
+<body>
+
+    <!-- BOTÓN FLOTANTE WHATSAPP -->
+    <a href="https://wa.me/56945568324?text=Hola!%20Quiero%20comprar%20un%20producto%20de%20Piel%20y%20Aroma%20Store" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl btn-hover flex items-center justify-center">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- NAVBAR -->
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-40 border-b border-pink-100">
+        <nav class="max-w-7xl mx-auto px-4 h-20 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-[#e87a90] tracking-tight">
+                Piel <span class="italic font-medium">&</span> Aroma
+            </a>
+            <div class="hidden md:flex space-x-8 items-center font-medium text-sm uppercase tracking-widest text-gray-600">
+                <a href="#productos" class="hover:text-[#e87a90] transition-colors">Productos</a>
+                <a href="#beneficios" class="hover:text-[#e87a90] transition-colors">Beneficios</a>
+                <a href="https://www.instagram.com/pielyaroma_store/" target="_blank" class="text-xl hover:text-[#e87a90]"><i class="fab fa-instagram"></i></a>
+            </div>
+            <a href="https://wa.me/56945568324" class="md:hidden text-2xl text-[#e87a90]"><i class="fab fa-whatsapp"></i></a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="relative bg-white py-12 md:py-20 px-4 overflow-hidden">
+            <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
+                    <span class="inline-block px-4 py-1 rounded-full bg-pink-100 text-[#e87a90] text-xs font-bold uppercase tracking-widest mb-4">Envios a todo Santiago 🇨🇱</span>
+                    <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6">Tu rutina de belleza <br><span class="text-[#e87a90] italic">en un solo lugar</span></h1>
+                    <p class="text-gray-600 text-lg mb-8 max-w-lg mx-auto md:mx-0">Descubre nuestros packs de skincare y cuidado capilar diseñados para resaltar tu brillo natural con productos accesibles.</p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <a href="#productos" class="bg-[#e87a90] text-white px-10 py-4 rounded-xl font-bold btn-hover text-center">Comprar Ahora</a>
+                        <a href="https://www.instagram.com/pielyaroma_store/" target="_blank" class="border-2 border-[#e87a90] text-[#e87a90] px-10 py-4 rounded-xl font-bold btn-hover text-center italic">Ver Instagram</a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <!-- Imagen Hero usando el pack capilar como referencia visual principal -->
+                    <img src="img/pack-capilar.jpeg" alt="Piel y Aroma Store" class="rounded-3xl shadow-2xl w-full object-cover h-[400px] md:h-[500px]">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN PRODUCTOS -->
+        <section id="productos" class="py-16 px-4 max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 italic text-gray-800">Nuestros Favoritos ✨</h2>
+                <div class="w-24 h-1 bg-[#e87a90] mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- PRODUCTO 1: MASCARILLAS PANDA -->
+                <article class="product-card bg-white rounded-2xl shadow-sm border border-gray-100 flex flex-col hover:shadow-xl transition-shadow">
+                    <div class="product-image-container">
+                        <img src="img/ojeras.jpeg" alt="Mascarillas para Ojeras Panda">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow text-center">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Membrana para Ojeras</h3>
+                        <p class="text-gray-500 text-sm mb-4">Variedades: Caviar, Colágeno y Caracol. Hidrata y nutre tu contorno de ojos.</p>
+                        <div class="mt-auto">
+                            <span class="block text-2xl font-bold text-[#e87a90] mb-4">$3.500</span>
+                            <a href="https://wa.me/56945568324?text=Hola!%20Quiero%20comprar%20las%20Mascarillas%20de%20Ojeras%20Panda" 
+                               class="w-full bg-[#333] hover:bg-[#e87a90] text-white py-3 rounded-lg flex items-center justify-center gap-2 font-semibold btn-hover transition-colors">
+                                <i class="fab fa-whatsapp"></i> Comprar
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PRODUCTO 2: PACK NIACINAMIDA BUBBALUU -->
+                <article class="product-card bg-white rounded-2xl shadow-sm border border-gray-100 flex flex-col hover:shadow-xl transition-shadow">
+                    <div class="product-image-container">
+                        <img src="img/niacinamida.jpeg" alt="Pack Niacinamida Bubbaluu">
+                        <span class="absolute top-3 right-3 bg-pink-500 text-white text-[10px] font-bold px-2 py-1 rounded-md uppercase tracking-tighter">Pack Facial</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow text-center">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Rutina Niacinamida</h3>
+                        <p class="text-gray-500 text-sm mb-4">Limpia, tonifica y repara. Revela la luminosidad natural de tu piel.</p>
+                        <div class="mt-auto">
+                            <span class="block text-2xl font-bold text-[#e87a90] mb-4">$19.990</span>
+                            <a href="https://wa.me/56945568324?text=Hola!%20Quiero%20comprar%20el%20Pack%20Niacinamida%20Bubbaluu" 
+                               class="w-full bg-[#333] hover:bg-[#e87a90] text-white py-3 rounded-lg flex items-center justify-center gap-2 font-semibold btn-hover transition-colors">
+                                <i class="fab fa-whatsapp"></i> Comprar
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PRODUCTO 3: CREMAS DE MANOS BUBBALUU -->
+                <article class="product-card bg-white rounded-2xl shadow-sm border border-gray-100 flex flex-col hover:shadow-xl transition-shadow">
+                    <div class="product-image-container">
+                        <img src="img/cremas-manos.jpeg" alt="Cremas de Manos Bubbaluu">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow text-center">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Cremas de Manos</h3>
+                        <p class="text-gray-500 text-sm mb-4">Aromas Tutti, Uva y Frutilla. Máxima hidratación en formato 100ml.</p>
+                        <div class="mt-auto">
+                            <span class="block text-2xl font-bold text-[#e87a90] mb-4">$2.990</span>
+                            <a href="https://wa.me/56945568324?text=Hola!%20Quiero%20comprar%20las%20Cremas%20de%20Manos%20Bubbaluu" 
+                               class="w-full bg-[#333] hover:bg-[#e87a90] text-white py-3 rounded-lg flex items-center justify-center gap-2 font-semibold btn-hover transition-colors">
+                                <i class="fab fa-whatsapp"></i> Comprar
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PRODUCTO 4: PACK CAPILAR COMPLETO -->
+                <article class="product-card bg-white rounded-2xl shadow-sm border border-gray-100 flex flex-col hover:shadow-xl transition-shadow">
+                    <div class="product-image-container">
+                        <img src="img/pack-capilar.jpeg" alt="Mega Pack Capilar Bubbaluu">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow text-center">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Mega Pack Capilar</h3>
+                        <p class="text-gray-500 text-sm mb-4">Shampoo, Bálsamo, Bomba Nutritiva y Thermo Protector. Todo lo que tu pelo necesita.</p>
+                        <div class="mt-auto">
+                            <span class="block text-2xl font-bold text-[#e87a90] mb-4">$21.990</span>
+                            <a href="https://wa.me/56945568324?text=Hola!%20Quiero%20comprar%20el%20Pack%20Capilar%20Bubbaluu" 
+                               class="w-full bg-[#333] hover:bg-[#e87a90] text-white py-3 rounded-lg flex items-center justify-center gap-2 font-semibold btn-hover transition-colors">
+                                <i class="fab fa-whatsapp"></i> Comprar
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN BENEFICIOS -->
+        <section id="beneficios" class="bg-white py-16 px-4">
+            <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <i class="fas fa-subway text-3xl text-[#e87a90] mb-4"></i>
+                    <h4 class="font-bold text-sm uppercase">Entrega en Metro</h4>
+                    <p class="text-xs text-gray-500">Santiago, Chile</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-heart text-3xl text-[#e87a90] mb-4"></i>
+                    <h4 class="font-bold text-sm uppercase">Packs de Valor</h4>
+                    <p class="text-xs text-gray-500">Más por menos</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-star text-3xl text-[#e87a90] mb-4"></i>
+                    <h4 class="font-bold text-sm uppercase">Resultados</h4>
+                    <p class="text-xs text-gray-500">Visibles y reales</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-whatsapp text-3xl text-[#e87a90] mb-4"></i>
+                    <h4 class="font-bold text-sm uppercase">Venta Directa</h4>
+                    <p class="text-xs text-gray-500">Atención rápida</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-white border-t border-pink-100 py-12 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left">
+                <h3 class="text-xl font-bold text-[#e87a90] mb-2">Piel & Aroma Store</h3>
+                <p class="text-gray-400 text-xs">Santiago, Chile | Entregas L1 y L2</p>
+            </div>
+            <div class="flex gap-6 text-2xl">
+                <a href="https://www.instagram.com/pielyaroma_store/" target="_blank" class="text-pink-500 hover:scale-110 transition-transform"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/56945568324" class="text-green-500 hover:scale-110 transition-transform"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p class="text-[10px] text-gray-300 uppercase tracking-widest italic">© 2024 Piel y Aroma Store</p>
+        </div>
+    </footer>
+
+</body>
+</html>
